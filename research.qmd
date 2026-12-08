@@ -16,3 +16,8 @@ My main research areas are **researcher mobility** and **metascience**. For this
 ::: {.publication-list}
 {{< include research/_data/publications.md >}}
 :::
+
+## Honors & Awards
+
+- **GSEBGo Junior Researcher Award (November 2026)** — Graduate School of Economic Behavior and Governance, University of Kassel (INCHER). Awarded for the 2026 *PNAS Nexus* publication on non-incentivized behavioral climate change interventions and publication bias.
+- **German Academic Exchange Service (DAAD) Prize (December 2020)** — Bard College Berlin. Awarded annually to outstanding international students at German higher education institutions for academic achievement and intercultural engagement.

@@ -37,6 +37,10 @@ Hardaker, A., Asanov, I., Bartoš, F., & Bruns, S. B. PNAS Nexus, 2026; [https:/
 - **09/2025** 10th Summer School on Data and Algorithms for ST&I Studies, KU Leuven
 - **11/2025** Causal Data Science Meeting, Copenhagen Business School
 
+### HONORS & AWARDS
+- **11/2026** **GSEBGo Junior Researcher Award**, Graduate School of Economic Behavior and Governance, University of Kassel (INCHER) — Awarded for the 2026 *PNAS Nexus* publication on non-incentivized behavioral climate change interventions and publication bias, recognizing methodological quality, scientific contribution, societal relevance, and innovative findings.
+- **12/2020** **German Academic Exchange Service (DAAD) Prize**, Bard College Berlin — Awarded annually by the DAAD to outstanding international students at German higher education institutions for academic excellence and intercultural engagement.
+
 ### ACADEMIC SERVICE
 **Peer reviewer (2026):** *npj Climate Action*; *Studies in Higher Education*
 
@@ -70,23 +74,23 @@ Hardaker, A., Asanov, I., Bartoš, F., & Bruns, S. B. PNAS Nexus, 2026; [https:/
 
 ### EDUCATION
 **University of Kassel**  
-*Master of Science; Economic Behavior and Governance* | Mar 2025 | Kassel, Germany  
+*Master of Science; Economics* | Mar 2025 | Kassel, Germany  
 
 - GPA: 4.0 (1.2 German scale); Thesis: Leveraging Double/Debiased Machine Learning to Improve Meta-Analyses
 
 **Bard College Berlin**  
 *Bachelor of Arts; Economics, Politics, and Social Thought* | May 2022 | Berlin, Germany  
 
-- Awards: DAAD Prize, Best Thesis Prize; GPA: 4.0 (1.0 German scale)
+- GPA: 4.0 (1.0 German scale); Best Thesis Prize
 
 **University of Florida**  
 *Bachelor of Science; Agriculture Operations Management* | Dec 2010 | Gainesville, Florida, USA  
 
 ### OTHER
 
-- **Technical Skills:** R, Python, SQL, FastAPI, Git, Stata, HTML, CSS, JavaScript, Causal Inference, Machine Learning, Statistical Modelling
+- **Technical Skills:** R, Python, SQL, FastAPI, Git, Stata, HTML, CSS, JavaScript, TypeScript, React, Supabase, Causal Inference, Machine Learning, Statistical Modelling
 - **Languages:** English (Native), German (C1) 
 - **Leadership:** President of Rugby Cassel (operations, recruitment, web development)
-- **Independent Project:** Founder & developer of MeetSpace, an event aggregation platform for scalable local discovery. Developed backend with Python, FastAPI & SQLite.
+- **Independent Project:** Founder & developer of MeetSpace (meet-space.com), a campus events board for local discovery built with TypeScript, React, Vite, Tailwind CSS, and Supabase.
 
 :::

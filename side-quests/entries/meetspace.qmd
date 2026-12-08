@@ -9,6 +9,4 @@ categories: [app, campus, events]
 
 ![](../../assets/meetspace.png){.project-snapshot .wide-snapshot fig-alt="Screenshot of MeetSpace showing campus event cards"}
 
-The visual style is deliberately more playful than this site: grid paper, sticker shadows, tape labels, and hand-drawn card treatment.
-
-[Visit MeetSpace](https://www.meet-space.com/) | [Intro video](https://www.youtube.com/watch?v=Mr4Pe7pxijI) | [GitHub](https://github.com/TalkToMeGoose/MeetSpace)
+[Visit MeetSpace](https://www.meet-space.com/) | [Intro video](https://www.youtube.com/watch?v=Mr4Pe7pxijI)
